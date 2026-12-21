@@ -30,7 +30,7 @@ The main objective is to develop practical knowledge of Machine Learning concept
 |---|---|---|
 | Week 1 | ML Fundamentals & Data Preprocessing | Completed |
 | Week 2 | Supervised Learning | Completed |
-| Week 3 | To be updated | Upcoming |
+| Week 3 | Unsupervised Learning & Model Evaluation | Completed |
 | Week 4 | To be updated | Upcoming |
 
 ## Repository Structure
@@ -51,9 +51,12 @@ Machine-Learning-AI-Internship/
 │   ├── Practice/
 │   ├── Assignment/
 │   └── House-Price-Prediction Mini Project/
-│    
-├── Week-03/
-│   └── README.md
+│
+├── Week-03-Unsupervised-Learning/
+│   ├── README.md
+│   ├── Practice/
+│   ├── Assignment/
+│   └── Iris Flower Clustering Mini Project/
 │
 └── Week-04/
     └── README.md
@@ -96,9 +99,24 @@ Performed data cleaning, missing value handling, categorical encoding and age di
 
 Developed a Linear Regression model to predict house prices based on house area. Evaluated model performance using regression metrics and visualized actual vs predicted prices.
 
-### Week 3 – Upcoming
+### Week 3 – Unsupervised Learning & Model Evaluation
 
-Details and implementations will be added after completing Week 3.
+**Topics:**
+- Unsupervised Learning
+- K-Means Clustering
+- Principal Component Analysis (PCA)
+- Elbow Method for Choosing K
+- Data Scaling
+- Dimensionality Reduction
+- Model Saving and Loading using Joblib and Pickle
+
+**Assignments:**
+- Applied K-Means clustering on the Iris dataset and visualized clusters.
+- Applied PCA to reduce dataset dimensions and calculated explained variance ratio.
+
+**Mini Project:** Iris Flower Clustering Project
+
+Implemented K-Means clustering with K=3 on the Iris dataset. Visualized flower clusters using scatter plots and compared predicted clusters with actual species labels. Also applied PCA for dimensionality reduction and saved the trained model using Joblib.
 
 ### Week 4 – Upcoming
 
@@ -109,16 +127,19 @@ Details and implementations will be added after completing Week 4.
 - Understand fundamental Machine Learning concepts.
 - Develop Python programming skills for data science.
 - Learn data cleaning and preprocessing techniques.
-- Implement Machine Learning algorithms.
+- Implement supervised and unsupervised Machine Learning algorithms.
 - Gain practical experience through real-world datasets and projects.
-- Understand model training and evaluation.
+- Understand model training, evaluation and visualization.
+- Apply dimensionality reduction techniques.
 - Build practical Machine Learning projects.
 
 ## Conclusion
 
 This repository serves as a record of my practical learning, assignments, and project implementations during the SkillNexis Machine Learning & AI Internship.
 
-I have successfully completed the first two weeks, covering Machine Learning fundamentals, data preprocessing and supervised learning. I will continue updating this repository with new assignments, projects and learning outcomes throughout the remaining internship.
+I have successfully completed the first three weeks, covering Machine Learning fundamentals, data preprocessing, supervised learning, clustering and dimensionality reduction.
+
+I will continue updating this repository with new assignments, projects and learning outcomes throughout the remaining internship.
 
 ---
 
