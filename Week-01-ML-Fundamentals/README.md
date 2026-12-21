@@ -67,7 +67,7 @@ To clean and preprocess the Titanic passenger dataset by handling missing values
 | File | Description |
 |---|---|
 | `titanic_data_cleaning.ipynb` | Data cleaning and preprocessing implementation |
-| `titanic_cleaned.xls` | Cleaned Titanic dataset |
+| `titanic_cleaned.csv` | Cleaned Titanic dataset |
 | `age_distribution.png` | Age distribution visualization |
 
 ## 5. Technologies and Libraries Used
