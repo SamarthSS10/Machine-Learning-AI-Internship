@@ -29,7 +29,7 @@ The main objective is to develop practical knowledge of Machine Learning concept
 | Week | Topics | Status |
 |---|---|---|
 | Week 1 | ML Fundamentals & Data Preprocessing | Completed |
-| Week 2 | To be updated | Upcoming |
+| Week 2 | Supervised Learning | Completed |
 | Week 3 | To be updated | Upcoming |
 | Week 4 | To be updated | Upcoming |
 
@@ -46,9 +46,12 @@ Machine-Learning-AI-Internship/
 │   ├── Practice/
 │   └── Titanic-Mini-Project/
 │
-├── Week-02/
-│   └── README.md
-│
+├── Week-02-Supervised-Learning/
+│   ├── README.md
+│   ├── Practice/
+│   ├── Assignment/
+│   └── House-Price-Prediction Mini Project/
+│    
 ├── Week-03/
 │   └── README.md
 │
@@ -68,19 +71,36 @@ Machine-Learning-AI-Internship/
 - Missing Value Handling
 - Categorical Encoding
 
-**Mini Project:** Titanic Survival Prediction – Data Cleaning Project
+**Mini Project:** Titanic Data Cleaning Project
 
-[Explore Week 1](./Week-01-ML-Fundamentals/)
+Performed data cleaning, missing value handling, categorical encoding and age distribution visualization using the Titanic dataset.
 
-### Week 2 – Coming Soon
+### Week 2 – Supervised Learning
 
-Details and implementations will be added after completing Week 2.
+**Topics:**
+- Supervised Learning
+- Linear Regression
+- Logistic Regression
+- Decision Tree Classifier
+- K-Nearest Neighbors (KNN)
+- Train-Test Split
+- Model Evaluation
+- Confusion Matrix
+- MAE, MSE, RMSE and R² Score
 
-### Week 3 – Coming Soon
+**Assignments:**
+- Linear Regression using the Housing dataset.
+- Logistic Regression using the Titanic dataset.
+
+**Mini Project:** House Price Prediction
+
+Developed a Linear Regression model to predict house prices based on house area. Evaluated model performance using regression metrics and visualized actual vs predicted prices.
+
+### Week 3 – Upcoming
 
 Details and implementations will be added after completing Week 3.
 
-### Week 4 – Coming Soon
+### Week 4 – Upcoming
 
 Details and implementations will be added after completing Week 4.
 
@@ -92,17 +112,16 @@ Details and implementations will be added after completing Week 4.
 - Implement Machine Learning algorithms.
 - Gain practical experience through real-world datasets and projects.
 - Understand model training and evaluation.
+- Build practical Machine Learning projects.
 
 ## Conclusion
 
 This repository serves as a record of my practical learning, assignments, and project implementations during the SkillNexis Machine Learning & AI Internship.
 
-I will continue updating this repository with new assignments, projects, and learning outcomes throughout the four-week internship.
+I have successfully completed the first two weeks, covering Machine Learning fundamentals, data preprocessing and supervised learning. I will continue updating this repository with new assignments, projects and learning outcomes throughout the remaining internship.
 
 ---
 
 **Internship Organization:** SkillNexis  
 **Internship Domain:** Machine Learning & Artificial Intelligence  
 **Duration:** 4 Weeks
-
-
