@@ -64,7 +64,6 @@ Machine-Learning-AI-Internship/
     ├── README.md
     ├── Practice/
     └── Heart Disease Prediction Project/
-        └── Heart-Disease-Prediction/
             ├── README.md
             ├── heart-disease-prediction.ipynb
             ├── heartcare_app_updated.py
