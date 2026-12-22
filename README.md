@@ -22,16 +22,18 @@ The main objective is to develop practical knowledge of Machine Learning concept
 - Scikit-learn
 - Matplotlib
 - Seaborn
+- Streamlit
+- Joblib
 - Git & GitHub
 
 ## Weekly Internship Progress
 
-| Week | Topics | Status |
+| **Week** | **Topics** | **Status** |
 |---|---|---|
 | Week 1 | ML Fundamentals & Data Preprocessing | Completed |
 | Week 2 | Supervised Learning | Completed |
 | Week 3 | Unsupervised Learning & Model Evaluation | Completed |
-| Week 4 | To be updated | Upcoming |
+| Week 4 | ML Practice & Heart Disease Prediction Capstone Project | Completed |
 
 ## Repository Structure
 
@@ -59,7 +61,15 @@ Machine-Learning-AI-Internship/
 │   └── Iris Flower Clustering Mini Project/
 │
 └── Week-04/
-    └── README.md
+    ├── README.md
+    ├── Practice/
+    └── Heart Disease Prediction Project/
+        └── Heart-Disease-Prediction/
+            ├── README.md
+            ├── heart-disease-prediction.ipynb
+            ├── heartcare_app_updated.py
+            ├── heart_disease_model.pkl
+            └── requirements.txt
 ```
 
 ## Projects & Assignments
@@ -67,6 +77,7 @@ Machine-Learning-AI-Internship/
 ### Week 1 – ML Fundamentals & Data Preprocessing
 
 **Topics:**
+
 - Introduction to Machine Learning
 - Supervised and Unsupervised Learning
 - Linear Regression
@@ -81,6 +92,7 @@ Performed data cleaning, missing value handling, categorical encoding and age di
 ### Week 2 – Supervised Learning
 
 **Topics:**
+
 - Supervised Learning
 - Linear Regression
 - Logistic Regression
@@ -92,6 +104,7 @@ Performed data cleaning, missing value handling, categorical encoding and age di
 - MAE, MSE, RMSE and R² Score
 
 **Assignments:**
+
 - Linear Regression using the Housing dataset.
 - Logistic Regression using the Titanic dataset.
 
@@ -102,6 +115,7 @@ Developed a Linear Regression model to predict house prices based on house area.
 ### Week 3 – Unsupervised Learning & Model Evaluation
 
 **Topics:**
+
 - Unsupervised Learning
 - K-Means Clustering
 - Principal Component Analysis (PCA)
@@ -111,6 +125,7 @@ Developed a Linear Regression model to predict house prices based on house area.
 - Model Saving and Loading using Joblib and Pickle
 
 **Assignments:**
+
 - Applied K-Means clustering on the Iris dataset and visualized clusters.
 - Applied PCA to reduce dataset dimensions and calculated explained variance ratio.
 
@@ -118,9 +133,45 @@ Developed a Linear Regression model to predict house prices based on house area.
 
 Implemented K-Means clustering with K=3 on the Iris dataset. Visualized flower clusters using scatter plots and compared predicted clusters with actual species labels. Also applied PCA for dimensionality reduction and saved the trained model using Joblib.
 
-### Week 4 – Upcoming
+### Week 4 – ML Practice & Capstone Project
 
-Details and implementations will be added after completing Week 4.
+**Topics:**
+
+- Data Loading and Exploration
+- Data Preprocessing and Cleaning
+- Handling Missing Values
+- Categorical Encoding
+- Feature Scaling
+- Classification Algorithms
+- Model Training and Evaluation
+- Model Saving and Loading using Joblib
+- Streamlit Application Development
+
+**Practice:**
+
+Completed hands-on Machine Learning exercises to strengthen practical understanding of data preprocessing, classification algorithms and model evaluation.
+
+**Capstone Project:** Heart Disease Prediction Using Machine Learning
+
+Developed an end-to-end Machine Learning project using the UCI Heart Disease Dataset to predict the presence or absence of heart disease based on patient health information.
+
+**Key Features:**
+
+- Data exploration and preprocessing.
+- Handling missing values and categorical encoding.
+- Implementation of Logistic Regression and Decision Tree Classifier.
+- Model evaluation using classification metrics.
+- Saving the trained model using Joblib.
+- Development of an interactive Streamlit web application.
+- Display of prediction results and model-estimated probability.
+
+**Project Files:**
+
+- `heart-disease-prediction.ipynb` – Model development and evaluation.
+- `heartcare_app_updated.py` – Streamlit web application.
+- `heart_disease_model.pkl` – Saved trained Machine Learning model.
+- `requirements.txt` – Required Python libraries and dependencies.
+- `README.md` – Project documentation.
 
 ## Learning Objectives
 
@@ -132,14 +183,17 @@ Details and implementations will be added after completing Week 4.
 - Understand model training, evaluation and visualization.
 - Apply dimensionality reduction techniques.
 - Build practical Machine Learning projects.
+- Develop interactive applications using trained Machine Learning models.
 
 ## Conclusion
 
-This repository serves as a record of my practical learning, assignments, and project implementations during the SkillNexis Machine Learning & AI Internship.
+This repository serves as a record of my practical learning, assignments, and project implementations during the four-week SkillNexis Machine Learning & AI Internship.
 
-I have successfully completed the first three weeks, covering Machine Learning fundamentals, data preprocessing, supervised learning, clustering and dimensionality reduction.
+Throughout the internship, I gained practical knowledge of Machine Learning fundamentals, data preprocessing, supervised learning, unsupervised learning, clustering, dimensionality reduction and model evaluation.
 
-I will continue updating this repository with new assignments, projects and learning outcomes throughout the remaining internship.
+As part of Week 4, I completed a Heart Disease Prediction capstone project and integrated the trained Machine Learning model into an interactive Streamlit web application.
+
+This internship helped me strengthen my Python programming skills and gain hands-on experience in developing end-to-end Machine Learning projects.
 
 ---
 
